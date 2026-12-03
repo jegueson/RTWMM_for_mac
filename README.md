@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./src/rome_pack/static/image/Roman_Strategy_Mod_Manager_Banner.png" alt="RTWMM for Mac" width="75%" />
+<img src="./src/rome_pack/static/image/Roman_Strategy_Mod_Manager_Banner.png" alt="RTWMM for Mac" width="100%" />
 
 </div>
 
