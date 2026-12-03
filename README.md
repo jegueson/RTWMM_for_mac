@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./src/rome_pack/static/image/Roman_Strategy_Mod_Manager_Banner.png" alt="RTWMM for Mac" width="75%" />
+
+</div>
+
 # RTWMM for Mac
 
 **Rome Total War Mod Manager / editor for macOS** — browse and edit Total War: Rome II `.pack` files without RPFM.
