@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rome II Pack Editor</title>
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Rome II Pack Editor</h1>
+      <p id="status" class="muted">Loading…</p>
+    </div>
+    <div class="actions">
+      <button id="btnSave" disabled>Save override pack</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Search paths…" />
+      </div>
+      <div id="crumbs" class="crumbs"></div>
+      <div id="tree" class="tree"></div>
+      <div id="searchResults" class="search-results hidden"></div>
+    </aside>
+
+    <section class="editor">
+      <div id="empty" class="empty">Select a file from the tree or search.</div>
+      <div id="panel" class="panel hidden"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

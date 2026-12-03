@@ -1,0 +1,10 @@
+Third-party notices
+===================
+
+vendor/schemas/schema_rom2.ron
+  Source: https://github.com/Frodo45127/rpfm-schemas
+  License: MIT
+  Copyright (c) Frodo45127 and rpfm-schemas contributors
+
+ESF / PFH format behaviour was cross-checked against RPFM
+(https://github.com/Frodo45127/rpfm), which is also MIT-licensed.

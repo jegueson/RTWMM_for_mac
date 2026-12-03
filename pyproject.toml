@@ -1,0 +1,23 @@
+[project]
+name = "rtwmm-for-mac"
+version = "0.1.0"
+description = "RTWMM for Mac — browse and edit Total War: Rome II PFH4 packs on macOS"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "RTWMM for Mac contributors" }]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/jegueson/RTWMM_for_mac"
+Issues = "https://github.com/jegueson/RTWMM_for_mac/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rtwmm = "rome_pack.server:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
